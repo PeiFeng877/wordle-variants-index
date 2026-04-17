@@ -1,0 +1,157 @@
+:root {
+  --bg: #f7f3ea;
+  --panel: #fffdf8;
+  --ink: #1d221d;
+  --muted: #656b64;
+  --line: #ddd7ca;
+  --link: #1e5b4f;
+  --link-hover: #123d35;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Iowan Old Style", Georgia, "Times New Roman", serif;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  margin: 0;
+  min-height: 100vh;
+  font-size: 16px;
+}
+
+a {
+  color: var(--link);
+}
+
+.page-shell {
+  margin: 0 auto;
+  max-width: 1100px;
+  padding: 32px 24px 56px;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  max-width: none;
+  white-space: nowrap;
+}
+
+.page-head {
+  margin-bottom: 22px;
+  padding-bottom: 18px;
+}
+
+.page-intro,
+.list-meta,
+.item-description,
+.item-meta {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.page-intro {
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.list-meta {
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+  margin-bottom: 0;
+  padding-bottom: 14px;
+}
+
+.list {
+  display: grid;
+  gap: 0;
+  margin-top: 8px;
+}
+
+.item {
+  border-top: 1px solid var(--line);
+  padding: 18px 0 20px;
+}
+
+.item:first-child {
+  border-top: 0;
+}
+
+.item-title {
+  font-size: 1.6rem;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.item-title a {
+  text-decoration: none;
+}
+
+.item-title a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-underline-offset: 0.08em;
+}
+
+.item-description {
+  font-size: 1.03rem;
+  margin-top: 8px;
+  max-width: 66ch;
+}
+
+.item-meta {
+  font-size: 0.92rem;
+  margin-top: 8px;
+  text-transform: none;
+}
+
+@media (min-width: 860px) {
+  .item {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
+  }
+
+  .item-title {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    padding-right: 22px;
+  }
+
+  .item-description,
+  .item-meta {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 720px) {
+  .page-shell {
+    padding: 24px 16px 40px;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+    white-space: normal;
+  }
+
+  .item-title {
+    font-size: 1.35rem;
+  }
+
+  .item-description {
+    font-size: 1rem;
+  }
+}

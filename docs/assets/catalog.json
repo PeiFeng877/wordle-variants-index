@@ -1,0 +1,343 @@
+{
+  "generatedAt": "2026-04-17T07:50:06.581Z",
+  "lastDirectoryVerification": "2026-04-17",
+  "featuredSlug": "dont-wordle-pro",
+  "ownedSiteUrl": "https://www.dontwordle.top",
+  "explainerUrl": "https://www.dontwordle.top/blog/what-is-dont-wordle",
+  "categories": [
+    "reverse/anti-wordle",
+    "geography",
+    "trivia",
+    "image/media",
+    "logic/grid",
+    "math/number",
+    "niche fandom"
+  ],
+  "games": [
+    {
+      "slug": "dont-wordle-pro",
+      "name": "Dont wordle pro",
+      "url": "https://www.dontwordle.top",
+      "description": "A reverse Wordle where every legal clue narrows the answer, but your objective is to survive six rows without ever typing it.",
+      "category": "reverse/anti-wordle",
+      "platform": "web",
+      "owned": true,
+      "featured": true,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "reverse-wordle",
+        "anti-wordle",
+        "daily",
+        "maintainer-pick",
+        "launched-2026"
+      ]
+    },
+    {
+      "slug": "antiwordle",
+      "name": "Antiwordle",
+      "url": "https://www.antiwordle.com",
+      "description": "The classic opposite-objective Wordle spin-off where the board keeps forcing information onto you until you eventually lose.",
+      "category": "reverse/anti-wordle",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "reverse-wordle",
+        "daily",
+        "opposite-objective",
+        "launched-2022"
+      ]
+    },
+    {
+      "slug": "evil-wordle",
+      "name": "Evil Wordle",
+      "url": "https://swag.github.io/evil-wordle/",
+      "description": "An adversarial Wordle that keeps shifting toward harder answers instead of cooperating with the solver.",
+      "category": "reverse/anti-wordle",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "adversarial",
+        "browser",
+        "hard-mode",
+        "launched-2022"
+      ]
+    },
+    {
+      "slug": "wormle",
+      "name": "Wormle",
+      "url": "https://www.wormle.com",
+      "description": "A newer daily word game that mixes word association with spatial reasoning instead of straight letter deduction.",
+      "category": "logic/grid",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "association",
+        "spatial",
+        "daily",
+        "launched-2024"
+      ]
+    },
+    {
+      "slug": "scrandle",
+      "name": "Scrandle",
+      "url": "https://scrandle.com",
+      "description": "A daily comparison game built around football-stadium food, community taste, and internet culture energy.",
+      "category": "niche fandom",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "football",
+        "food",
+        "community",
+        "comparison"
+      ]
+    },
+    {
+      "slug": "sharp-words",
+      "name": "Sharp Words",
+      "url": "https://www.sharpwords.app",
+      "description": "A word puzzle that blends crossword instincts with constrained guessing, then stretches across web and mobile.",
+      "category": "logic/grid",
+      "platform": "multi",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "crossword",
+        "mobile",
+        "word-puzzle",
+        "launched-2024"
+      ]
+    },
+    {
+      "slug": "timeswipe",
+      "name": "TimeSwipe",
+      "url": "https://play.timeswipe.fun",
+      "description": "A timeline guessing game where you decide whether a historical event happened before or after the shown year.",
+      "category": "trivia",
+      "platform": "multi",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "history",
+        "timeline",
+        "daily",
+        "launched-2024"
+      ]
+    },
+    {
+      "slug": "worldle",
+      "name": "Worldle",
+      "url": "https://worldle.teuteuf.fr",
+      "description": "One of the clearest post-Wordle hits: identify a country from its outline, then refine the guess with geography clues.",
+      "category": "geography",
+      "platform": "multi",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "maps",
+        "country",
+        "daily",
+        "launched-2022"
+      ]
+    },
+    {
+      "slug": "wardle",
+      "name": "Wardle",
+      "url": "https://wardle.puntofisso.net",
+      "description": "A UK-local-government twist on geography guessing that narrows the map challenge into a more specialized regional niche.",
+      "category": "geography",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "uk",
+        "regional",
+        "maps",
+        "launched-2022"
+      ]
+    },
+    {
+      "slug": "mapl",
+      "name": "Mapl",
+      "url": "https://mapl.life",
+      "description": "A recent map-guessing game that strips locations into a more graphic visual challenge than ordinary geography trivia.",
+      "category": "geography",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "maps",
+        "visual",
+        "guessing",
+        "launched-2024"
+      ]
+    },
+    {
+      "slug": "tradle",
+      "name": "Tradle",
+      "url": "https://games.oec.world/en/tradle/",
+      "description": "A trade-data spin on geography games where you infer the country from export composition rather than shape alone.",
+      "category": "geography",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "trade",
+        "data",
+        "treemap",
+        "launched-2022"
+      ]
+    },
+    {
+      "slug": "crossherd",
+      "name": "Crossherd",
+      "url": "https://crossherd.clevergoat.com",
+      "description": "A fast daily mini-crossword that leans more into speed and clean pattern recognition than sprawling clue density.",
+      "category": "logic/grid",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "crossword",
+        "mini",
+        "daily",
+        "speed"
+      ]
+    },
+    {
+      "slug": "stacked",
+      "name": "Stacked",
+      "url": "https://stacked.clevergoat.com",
+      "description": "A word-grouping game that asks you to uncover hidden category structure across groups of different sizes.",
+      "category": "logic/grid",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "categories",
+        "daily",
+        "word-groups",
+        "patterning"
+      ]
+    },
+    {
+      "slug": "proximity",
+      "name": "Proximity",
+      "url": "https://proximity.clevergoat.com",
+      "description": "A semantic guessing game that scores how close your word meaning is to the hidden target rather than matching letters.",
+      "category": "logic/grid",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "semantic",
+        "meaning",
+        "unlimited",
+        "word-search"
+      ]
+    },
+    {
+      "slug": "flipple",
+      "name": "Flipple",
+      "url": "https://flipple.clevergoat.com",
+      "description": "A word-ladder-style puzzle about transforming one word into another through valid intermediate steps.",
+      "category": "logic/grid",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "word-chain",
+        "logic",
+        "transformation",
+        "daily"
+      ]
+    },
+    {
+      "slug": "angle",
+      "name": "Angle",
+      "url": "https://angle.wtf",
+      "description": "A lightweight number-estimation game where the whole challenge is reading and naming a visual angle precisely.",
+      "category": "math/number",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "degrees",
+        "estimation",
+        "visual",
+        "launched-2022"
+      ]
+    },
+    {
+      "slug": "addle",
+      "name": "Addle",
+      "url": "https://alex.strinka.net",
+      "description": "A math-wordle hybrid that swaps letters for an addition equation while preserving the familiar clue-driven rhythm.",
+      "category": "math/number",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "equations",
+        "addition",
+        "logic",
+        "launched-2022"
+      ]
+    },
+    {
+      "slug": "actorle",
+      "name": "Actorle",
+      "url": "https://actorle.com",
+      "description": "A film-and-TV guessing game that turns actor recognition into a clue ladder rather than a pure fandom quiz.",
+      "category": "image/media",
+      "platform": "web",
+      "owned": false,
+      "featured": false,
+      "lastVerified": "2026-04-17",
+      "status": "active",
+      "tags": [
+        "cinema",
+        "portraits",
+        "daily",
+        "media"
+      ]
+    }
+  ]
+}
