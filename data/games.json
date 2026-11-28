@@ -232,5 +232,23 @@
     "lastVerified": "2026-04-17",
     "status": "active",
     "tags": ["cinema", "portraits", "daily", "media"]
+  },
+  {
+    "slug": "minecraft-krillion",
+    "name": "Minecraft Krillion",
+    "url": "https://minecraftkrillion.net/",
+    "description": "A daily Minecraft trivia game where uncommon correct answers carry you farther toward bedrock over seven shared prompts.",
+    "category": "trivia",
+    "platform": "web",
+    "owned": false,
+    "featured": false,
+    "lastVerified": "2026-11-28",
+    "status": "active",
+    "tags": [
+      "daily",
+      "trivia",
+      "rare-answers",
+      "minecraft"
+    ]
   }
 ]
